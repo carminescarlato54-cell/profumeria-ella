@@ -1,0 +1,7 @@
+{
+  "name": "Profumeria Ella ",
+  "description": "Dal 1993 un piccolo grande punto di riferimento a Rende per stile e professionalità.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
